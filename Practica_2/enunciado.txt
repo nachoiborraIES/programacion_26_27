@@ -1,0 +1,64 @@
+En esta práctica evaluable utilizaremos estructuras iterativas y selectivas combinadas, así como tratamiento de excepciones, junto con algunos de los tipos básicos que hemos visto en el Tema 3. Para ello se pide que completes estos ejercicios en ficheros fuente separados, con el nombre que se indica en cada uno.
+
+Ejercicio 1
+
+Crea un programa en un fichero llamado Practica_2_1.cs que le pida al usuario:
+
+- La altura de una figura (entero válido mayor o igual que 3; deberemos asegurarnos de que sea así y repetir hasta que lo sea)
+- El carácter con el que dibujar el contorno de la figura (tipo "char", supondremos que será correcto)
+- El carácter con el que dibujar el relleno de la figura (tipo "char", supondremos que será correcto)
+
+Con ello deberá dibujar una pirámide invertida como esta, con tantas alturas como haya indicado el usuario, y con el símbolo de borde y relleno que haya dicho (en este caso, se supone que el usuario ha elegido altura 5, borde con almohadillas # y relleno con asteriscos *):
+
+##########
+ #******#
+  #****#
+   #**#
+    ##
+
+Ejercicio 2
+
+Crea un programa en un fichero llamado Practica_2_2.cs en el que vas a calcular el consumo medio de un viaje dividido en tramos, y el coste total de combustible:
+
+- Primero pediremos al usuario cuántos tramos tiene su viaje (entero positivo mayor que 0; en caso contrario finalizaremos el programa con un mensaje de "Error: número de tramos incorrecto")
+- Después, le pediremos para cada tramo:
+    - Los kilómetros recorridos (número real mayor que 0)
+    - Los litros de combustible consumidos en el tramo (número real mayor que 0)
+    - Deberemos comprobar usando excepciones, condiciones y bucles que cada dato es correcto antes de pasar al siguiente y repetir hasta que lo sea.
+- A continuación, le pediremos el precio actual del litro de combustible (número real entre 0.5 y 3.0 €/L, también validado y repetido si es necesario)
+- Finalmente, mostraremos un resumen con:
+    - El total de kilómetros recorridos y litros consumidos.
+    - El consumo medio a los 100 km (Consumo= (litros totales / km totales) * 100)
+    - El coste total del combustible en el viaje redondeado a 2 decimales
+    - Un valor booleano (bool) para un mensaje condicional indicando si el vehículo tuvo un "Consumo eficiente" (se considera eficiente si el consumo medio a los 100 km es inferior a 6.0 litros).
+
+Ejemplo de funcionamiento:
+
+Indica cuántos tramos tuvo tu viaje: 2
+
+--- Tramo 1 ---
+Kilómetros recorridos: 150
+Litros consumidos: -5
+Error: El valor debe ser mayor que 0. Introdúcelo de nuevo: 9,5
+
+--- Tramo 2 ---
+Kilómetros recorridos: abc
+Error: Entrada no válida. Introduce un número real: 200
+Litros consumidos: 11,2
+
+Introduce el precio del litro de combustible (€/L): 1,65
+
+================ RESUMEN DEL VIAJE ================
+Distancia total: 350.00 km
+Combustible total: 20.70 L
+Consumo medio: 5.91 L/100km
+Coste total del viaje: 34.16 €
+¿Vehículo eficiente?: SI
+
+Consideraciones al realizar los ejercicios
+
+Echa un vistazo a las normas generales de calificación de los ejercicios entregables, para saber cómo deben hacerse y qué aspectos se penalizan.
+
+Para entregar
+
+Debes entregar los dos ficheros fuente .cs (NO los compilados). Puedes entregarlos sueltos o bien comprimidos en un fichero ZIP o similar llamado Practica2.zip.
